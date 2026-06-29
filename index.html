@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieVerse</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div id="sidebar" class="sidebar">
+
+    <div class="sidebar-header">
+
+        <h2>🎬 MovieVerse</h2>
+
+        <button id="closeSidebar">&times;</button>
+
+    </div>
+
+    <a href="index.html">
+        <i class="fa-solid fa-house"></i>
+        Home
+    </a>
+
+    <a href="favorites.html">
+        <i class="fa-solid fa-heart"></i>
+        Favorites
+    </a>
+
+    <a href="watchlater.html">
+        <i class="fa-solid fa-bookmark"></i>
+        Watch Later
+    </a>
+
+    <a href="profile.html">
+        <i class="fa-solid fa-user"></i>
+        Profile
+    </a>
+
+    <a href="#" id="themeBtn">
+        <i class="fa-solid fa-moon"></i>
+        Theme
+    </a>
+
+</div>
+
+<!-- Top Bar -->
+
+<header>
+
+    <button id="menuBtn">
+        ☰
+    </button>
+
+    <h1>🎬 MovieVerse</h1>
+
+    <p>Discover Your Next Favorite Movie</p>
+
+</header>
+
+<!-- Search -->
+
+<section class="search-section">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search movies..."
+    >
+
+    <button id="searchBtn">
+        Search
+    </button>
+
+</section>
+
+<!-- Movies -->
+
+<main>
+
+    <div id="movieContainer">
+
+    </div>
+
+</main>
+
+<!-- Movie Details Modal -->
+
+<div id="movieModal" class="modal">
+
+    <div class="modal-content">
+
+        <span id="closeModal">&times;</span>
+
+        <div id="modalBody"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

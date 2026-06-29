@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>MovieVerse | Favorites</title>
+
+    <link rel="stylesheet" href="favorites.css">
+
+</head>
+
+<body>
+
+    <div class="page">
+
+        <header class="topbar">
+
+            <div>
+
+                <p class="eyebrow">
+
+                    MovieVerse
+
+                </p>
+
+                <h1>
+
+                    ❤️ Favorites
+
+                </h1>
+
+                <p class="subtitle">
+
+                    Your personal Hall of Fame.
+
+                </p>
+
+            </div>
+
+            <button
+                class="new-btn"
+                id="addFavoriteBtn">
+
+                + Add Favorite
+
+            </button>
+
+        </header>
+
+        <main>
+
+            <section
+                class="stats">
+
+                <div class="stat-card">
+
+                    <h3 id="totalMovies">
+
+                        0
+
+                    </h3>
+
+                    <p>
+
+                        Favorite Movies
+
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>
+
+                        ⭐
+
+                    </h3>
+
+                    <p>
+
+                        Hall of Fame
+
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>
+
+                        🎬
+
+                    </h3>
+
+                    <p>
+
+                        Movie Collection
+
+                    </p>
+
+                </div>
+
+            </section>
+
+            <section
+                id="favoritesContainer"
+                class="favorites-grid">
+
+            </section>
+
+            <section
+                id="emptyState"
+                class="empty-state">
+
+                <div class="empty-icon">
+
+                    ❤️
+
+                </div>
+
+                <h2>
+
+                    No Favorite Movies Yet
+
+                </h2>
+
+                <p>
+
+                    Save the movies you absolutely love.
+
+                </p>
+
+                <button
+                    class="new-btn"
+                    id="emptyAddBtn">
+
+                    + Add Favorite
+
+                </button>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <div
+        class="modal"
+        id="favoriteModal">
+
+        <div class="modal-content">
+
+            <div class="modal-head">
+
+                <h2 id="modalHeading">
+
+                    Add Favorite
+
+                </h2>
+
+                <button
+                    id="closeFavoriteModal"
+                    class="close">
+
+                    &times;
+
+                </button>
+
+            </div>
+
+            <form
+                id="favoriteForm"
+                class="form-grid">
+
+                <input
+                    type="text"
+                    id="movieTitle"
+                    placeholder="Movie Title"
+                    required>
+
+                <input
+                    type="text"
+                    id="movieGenre"
+                    placeholder="Genre">
+
+                <input
+                    type="number"
+                    id="movieYear"
+                    placeholder="Year">
+
+                <input
+                    type="number"
+                    id="movieRating"
+                    placeholder="Your Rating (1-10)"
+                    min="1"
+                    max="10">
+
+                <textarea
+                    id="movieNote"
+                    rows="5"
+                    placeholder="Why do you love this movie? ❤️"></textarea>
+
+                <button
+                    type="submit">
+
+                    Save Favorite
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="favorites.js"></script>
+
+</body>
+
+</html>

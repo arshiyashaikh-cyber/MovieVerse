@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>MovieVerse | Watch Later</title>
+
+    <link rel="stylesheet" href="watchlater.css">
+
+</head>
+
+<body>
+
+    <div class="page">
+
+        <header class="topbar">
+
+            <div>
+
+                <p class="eyebrow">
+                    MovieVerse
+                </p>
+
+                <h1>
+                    Watch Later
+                </h1>
+
+                <p class="subtitle">
+                    Plan your next movie night 🍿
+                </p>
+
+            </div>
+
+            <button
+                class="new-btn"
+                id="addMovieBtn">
+
+                + New Movie
+
+            </button>
+
+        </header>
+
+        <main>
+
+            <section
+                id="watchLaterContainer"
+                class="bookmark-grid">
+
+            </section>
+
+            <section
+                id="emptyState"
+                class="empty-state">
+
+                <div class="empty-icon">
+
+                    📚
+
+                </div>
+
+                <h2>
+
+                    Nothing Here Yet
+
+                </h2>
+
+                <p>
+
+                    Add your first movie and start planning your movie marathon.
+
+                </p>
+
+                <button
+                    class="new-btn"
+                    id="emptyAddBtn">
+
+                    + Add Movie
+
+                </button>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <div
+        class="modal"
+        id="watchLaterModal">
+
+        <div class="modal-content">
+
+            <div class="modal-head">
+
+                <h2 id="modalHeading">
+
+                    Add Movie
+
+                </h2>
+
+                <button
+                    id="closeWatchLaterModal"
+                    class="close">
+
+                    &times;
+
+                </button>
+
+            </div>
+
+            <form
+                id="watchLaterForm"
+                class="form-grid">
+
+                <input
+                    type="text"
+                    id="movieTitle"
+                    placeholder="Movie Title"
+                    required>
+
+                <input
+                    type="date"
+                    id="movieDate"
+                    required>
+
+                <input
+                    type="text"
+                    id="movieGenre"
+                    placeholder="Genre">
+
+                <select
+                    id="moviePriority">
+
+                    <option>
+
+                        High
+
+                    </option>
+
+                    <option selected>
+
+                        Medium
+
+                    </option>
+
+                    <option>
+
+                        Low
+
+                    </option>
+
+                </select>
+
+                <textarea
+                    id="movieNote"
+                    rows="5"
+                    placeholder="Why do you want to watch this movie? 🍿"></textarea>
+
+                <button
+                    type="submit">
+
+                    Save Movie
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="watchlater.js"></script>
+
+</body>
+
+</html>
